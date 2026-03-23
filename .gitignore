@@ -1,0 +1,6 @@
+# 排除虚拟环境
+venv/
+*.pyc
+__pycache__/
+logs/
+*.log
