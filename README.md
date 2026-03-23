@@ -1,3 +1,5 @@
+项目讲义链接见https://jx7281bgmy0.feishu.cn/wiki/M43LwzMGeinAD5kUunYc18eqnVd
+
 7.4 医疗KBQA系统实现
 
 这个章节项目包括NLU,logs,joint_utils文件夹和kg_config.py main.py modules.py文件⬇️
