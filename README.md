@@ -1,6 +1,6 @@
 7.4 医疗KBQA系统实现
 
-这个章节项目包括NLU,logs,joint_utils文件夹和kg_config.py main.py modules.py文件
+这个章节项目包括NLU,logs,joint_utils文件夹和kg_config.py main.py modules.py文件⬇️
 
 <img src="assets/image-20260323180903188.png" alt="image-20260323180903188" style="zoom: 67%;" />
 
