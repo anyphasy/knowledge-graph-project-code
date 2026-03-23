@@ -53,8 +53,8 @@ def main():
         st.session_state.history.append({"role": "assistant", "content": response})
 
         # 只保留十轮对话，这个可根据自己的情况设定
-        if len(st.session_state.history) > 4:
-            st.session_state.history = st.session_state.history[-4:]
+        if len(st.session_state.history) > 10:
+            st.session_state.history = st.session_state.history[-10:]
 
 if __name__ == "__main__":
     main()
